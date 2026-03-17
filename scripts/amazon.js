@@ -78,7 +78,7 @@ document.querySelectorAll('.js-add-to-cart')
          cartQuantity +=item.quantity;
       })
       
-      document.querySelector('.js-cart-quantity').innerHTML=cartQuantity;
+      document.querySelector('.js-cart-      quantity').innerHTML=cartQuantity;
  
     });
 })
