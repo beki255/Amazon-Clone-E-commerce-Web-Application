@@ -1,3 +1,7 @@
+import {cart} from '../data/cart.js';
+
+
+
 let productsHTML='';
 products.forEach((product)=>{
  productsHTML +=`
@@ -61,7 +65,6 @@ document.querySelectorAll('.js-add-to-cart')
         }
 
       });
-
       if (matchingItem){
         matchingItem.quantity +=1;
       }else{
@@ -70,7 +73,6 @@ document.querySelectorAll('.js-add-to-cart')
         quantity:1
       });
       }
-      
       let cartQuantity=0;
       cart.forEach((item) => {
          cartQuantity +=item.quantity;
